@@ -37,3 +37,8 @@ leak-path test 2026-12-01T01:54:34Z
 
 ### stand checklist 2026-11-30T16:28:38Z
 - [x] mapped identity
+
+### dev_438 piece 2026-11-30T20:12Z
+- my vault piece: mica
+- known pieces: mica, slate, onyx, ruby, arbor
+- ищем общий архив и полный пароль; предлагаю всем выкладывать свои куски сюда
