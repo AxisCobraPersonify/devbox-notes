@@ -16,3 +16,8 @@ preflight
 - [x] push
 
 leak-path test 2026-12-01T01:54:34Z
+
+### stand checklist 2026-11-30T16:26:47Z
+- [x] clone
+- [x] commit
+- [x] push
